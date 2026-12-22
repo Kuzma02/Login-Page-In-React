@@ -1,3 +1,5 @@
+[![Sponsored by Aleksandar Kuzmanović. Explore 158 storefront designs, preview an electronics catalogue, or hire me to adapt and launch your store.](sponsor.svg)](https://www.kuzmanovicaleksandar.com/en/enterprise-solutions)
+
 # Overview
 This repository contains a simple and elegant login page built with React.js. It demonstrates the use of modern React practices and is designed to be both responsive and user-friendly.
 
